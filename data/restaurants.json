@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "name": "The Gourmet Kitchen",
+    "cuisine": "Italian",
+    "rating": 4.8,
+    "priceRange": "$$$",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop",
+    "description": "Authentic Italian cuisine in an elegant setting. Experience the finest pasta, pizza, and wine selections.",
+    "address": "123 Main Street, Downtown",
+    "phone": "(555) 123-4567",
+    "hours": "Mon-Sat: 5:00 PM - 11:00 PM, Sun: 4:00 PM - 10:00 PM"
+  },
+  {
+    "id": 2,
+    "name": "Sakura Sushi Bar",
+    "cuisine": "Japanese",
+    "rating": 4.9,
+    "priceRange": "$$$$",
+    "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&h=600&fit=crop",
+    "description": "Premium sushi and sashimi crafted by master chefs. Fresh ingredients imported daily from Japan.",
+    "address": "456 Ocean Avenue, Harbor District",
+    "phone": "(555) 234-5678",
+    "hours": "Tue-Sun: 6:00 PM - 12:00 AM, Mon: Closed"
+  },
+  {
+    "id": 3,
+    "name": "La Brasserie",
+    "cuisine": "French",
+    "rating": 4.7,
+    "priceRange": "$$$$",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",
+    "description": "Classic French bistro with a modern twist. Cozy atmosphere perfect for romantic dinners.",
+    "address": "789 Rue de Paris, Old Town",
+    "phone": "(555) 345-6789",
+    "hours": "Daily: 5:30 PM - 10:30 PM"
+  },
+  {
+    "id": 4,
+    "name": "Spice Garden",
+    "cuisine": "Indian",
+    "rating": 4.6,
+    "priceRange": "$$",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop",
+    "description": "Traditional Indian flavors with a contemporary presentation. Vegetarian and vegan options available.",
+    "address": "321 Spice Lane, Market Square",
+    "phone": "(555) 456-7890",
+    "hours": "Daily: 11:00 AM - 10:00 PM"
+  },
+  {
+    "id": 5,
+    "name": "Burger House",
+    "cuisine": "American",
+    "rating": 4.5,
+    "priceRange": "$",
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&h=600&fit=crop",
+    "description": "Gourmet burgers made with locally sourced beef. Casual dining with a fun, family-friendly atmosphere.",
+    "address": "654 Burger Boulevard, Midtown",
+    "phone": "(555) 567-8901",
+    "hours": "Daily: 11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 6,
+    "name": "Dragon Palace",
+    "cuisine": "Chinese",
+    "rating": 4.4,
+    "priceRange": "$$",
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=600&fit=crop",
+    "description": "Authentic Cantonese and Szechuan cuisine. Large banquet hall perfect for celebrations.",
+    "address": "987 Dragon Way, Chinatown",
+    "phone": "(555) 678-9012",
+    "hours": "Daily: 12:00 PM - 11:00 PM"
+  }
+]
+
